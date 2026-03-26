@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+opencv-python
+face-recognition
+numpy
+python-multipart
+requests
+pydantic
+pydantic-settings
+python-dotenv
+mediapipe
+librosa
+speechbrain
+torch
+torchaudio

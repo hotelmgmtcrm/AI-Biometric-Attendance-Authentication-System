@@ -1,0 +1,186 @@
+{
+	"info": {
+		"_postman_id": "928fd3ca-28a5-4189-b7a8-0d913a5dbac9",
+		"name": "BioTrack.ai API",
+		"description": "Enterprise-grade AI Biometric Attendance System",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Auth",
+			"item": [
+				{
+					"name": "Sign-Up (Organization)",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"username\": \"admin.org\",\n  \"email\": \"admin@office.com\",\n  \"password\": \"P@ssword123\",\n  \"organizationName\": \"TechCorp Inc.\",\n  \"address\": \"California, USA\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:8080/api/auth/signup"
+					}
+				},
+				{
+					"name": "Login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"username\": \"admin.org\",\n  \"password\": \"P@ssword123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:8080/api/auth/login"
+					}
+				}
+			]
+		},
+		{
+			"name": "User Management",
+			"item": [
+				{
+					"name": "List Organization Users",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{jwtToken}}"
+							}
+						],
+						"url": "http://localhost:8080/api/users"
+					}
+				},
+				{
+					"name": "Bulk Create Users",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{jwtToken}}"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "[\n  {\n    \"username\": \"john.doe\",\n    \"email\": \"john@gmail.com\",\n    \"fullName\": \"John Doe\",\n    \"role\": \"USER\"\n  }\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:8080/api/users/bulk"
+					}
+				}
+			]
+		},
+		{
+			"name": "Biometrics",
+			"item": [
+				{
+					"name": "Enroll Face",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{jwtToken}}"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"type": "file",
+									"src": []
+								}
+							]
+						},
+						"url": "http://localhost:8080/api/biometric/face/enroll"
+					}
+				},
+				{
+					"name": "Enroll Voice (Neural)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{jwtToken}}"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"type": "file",
+									"src": []
+								}
+							]
+						},
+						"url": "http://localhost:8080/api/biometric/voice/enroll"
+					}
+				}
+			]
+		},
+		{
+			"name": "Attendance Engine",
+			"item": [
+				{
+					"name": "Mark Attendance",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"type": "file",
+									"src": []
+								},
+								{
+									"key": "deviceId",
+									"value": "TERM-MAIN-01"
+								}
+							]
+						},
+						"url": "http://localhost:8080/api/attendance/mark"
+					}
+				},
+				{
+					"name": "Get Analytics (Heatmap)",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{jwtToken}}"
+							}
+						],
+						"url": "http://localhost:8080/api/reports/analytics?days=30"
+					}
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "jwtToken",
+			"value": "your_token_here"
+		}
+	]
+}

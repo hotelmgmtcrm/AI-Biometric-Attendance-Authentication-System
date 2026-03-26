@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: BioTrack SaaS Backend
+  datasource:
+    url: jdbc:postgresql://localhost:5432/biotrack_db
+    username: biotrack
+    password: password
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+server:
+  port: 8080
+
+# BioTrack SaaS configurations
+biotrack:
+  jwt:
+    secret: ${JWT_SECRET:vF9k4H9!t@L9z2$p5r7m2q8u1w5x8z3v6y9B1E4H7K6M5N8QRCW6Y901234567890}
+    expiration: 3600 # 1 hour
+    refresh: 604800 # 7 days
+  ai-service:
+    url: http://localhost:8000 # FastAPI server
+
+logging:
+  level:
+    com.biotrack: DEBUG
+    org.springframework.security: DEBUG

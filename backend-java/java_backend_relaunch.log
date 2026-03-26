@@ -1,0 +1,249 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< com.biotrack:backend-java >----------------------
+[INFO] Building BioTrack SaaS Backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.0:run (default-cli) > test-compile @ backend-java >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ backend-java ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ backend-java ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ backend-java ---
+[INFO] skip non existing resourceDirectory /Users/pritamsharma/Documents/AI Biometric Attendance Authentication System/backend-java/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ backend-java ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] <<< spring-boot:3.2.0:run (default-cli) < test-compile @ backend-java <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.0:run (default-cli) @ backend-java ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2026-03-25T20:11:27.954+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] com.biotrack.BioTrackApplication         : Starting BioTrackApplication using Java 17.0.15 with PID 63840 (/Users/pritamsharma/Documents/AI Biometric Attendance Authentication System/backend-java/target/classes started by pritamsharma in /Users/pritamsharma/Documents/AI Biometric Attendance Authentication System/backend-java)
+2026-03-25T20:11:27.954+05:30 DEBUG 63840 --- [BioTrack SaaS Backend] [           main] com.biotrack.BioTrackApplication         : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-03-25T20:11:27.955+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] com.biotrack.BioTrackApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-03-25T20:11:28.248+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-25T20:11:28.248+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-25T20:11:28.307+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 56 ms. Found 5 JPA repository interfaces.
+2026-03-25T20:11:28.314+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-25T20:11:28.314+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-25T20:11:28.320+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.biotrack.core.repositories.AttendanceRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-03-25T20:11:28.320+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.biotrack.core.repositories.BiometricRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-03-25T20:11:28.321+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.biotrack.core.repositories.OrganizationRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-03-25T20:11:28.321+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.biotrack.core.repositories.SuspiciousRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-03-25T20:11:28.321+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.biotrack.core.repositories.UserRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-03-25T20:11:28.321+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 4 ms. Found 0 Redis repository interfaces.
+2026-03-25T20:11:28.542+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-03-25T20:11:28.546+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-25T20:11:28.546+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-03-25T20:11:28.570+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-25T20:11:28.570+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 600 ms
+2026-03-25T20:11:28.620+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-25T20:11:28.639+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-03-25T20:11:28.649+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-03-25T20:11:28.722+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-25T20:11:28.730+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-25T20:11:28.786+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@42211e04
+2026-03-25T20:11:28.787+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-25T20:11:28.821+05:30  WARN 63840 --- [BioTrack SaaS Backend] [           main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-25T20:11:29.131+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    create table attendance_records (
+        id bigserial not null,
+        created_at timestamp(6),
+        deleted boolean not null,
+        updated_at timestamp(6),
+        check_in_time timestamp(6),
+        check_out_time timestamp(6),
+        confidence_score float(53),
+        device_identifier varchar(255),
+        location varchar(255),
+        reason TEXT,
+        status varchar(255) check (status in ('PRESENT','ABSENT','LATE','HALF_DAY','MISMATCH','SUSPICIOUS')),
+        organization_id bigint not null,
+        user_id bigint not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table biometric_data (
+        id bigserial not null,
+        created_at timestamp(6),
+        deleted boolean not null,
+        updated_at timestamp(6),
+        body_profile TEXT,
+        enrollment_version bigint,
+        face_embedding TEXT,
+        verified boolean not null,
+        voice_embedding TEXT,
+        user_id bigint not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table organizations (
+        id bigserial not null,
+        created_at timestamp(6),
+        deleted boolean not null,
+        updated_at timestamp(6),
+        active boolean not null,
+        address varchar(255),
+        contact_email varchar(255),
+        domain varchar(255),
+        late_grace_in_minutes integer,
+        name varchar(255) not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table suspicious_attempts (
+        id bigserial not null,
+        created_at timestamp(6),
+        deleted boolean not null,
+        updated_at timestamp(6),
+        admin_notes varchar(255),
+        confidence_score float(53),
+        device_id varchar(255),
+        ip_address varchar(255),
+        liveness_score float(53),
+        reason TEXT,
+        reviewed boolean not null,
+        thumbnail_image_url varchar(255),
+        user_id bigint,
+        organization_id bigint not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table users (
+        id bigserial not null,
+        created_at timestamp(6),
+        deleted boolean not null,
+        updated_at timestamp(6),
+        active boolean not null,
+        body_profile_enrolled boolean not null,
+        dob date,
+        email varchar(255) not null,
+        face_enrolled boolean not null,
+        full_name varchar(255),
+        password varchar(255) not null,
+        phone_number varchar(255),
+        role varchar(255) check (role in ('SUPER_ADMIN','ORG_ADMIN','MANAGER','USER')),
+        username varchar(255) not null,
+        voice_enrolled boolean not null,
+        organization_id bigint,
+        primary key (id)
+    )
+Hibernate: 
+    alter table if exists biometric_data 
+       drop constraint if exists UK_115r6tffs42hr19e1llnm6prv
+2026-03-25T20:11:29.219+05:30  WARN 63840 --- [BioTrack SaaS Backend] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-03-25T20:11:29.219+05:30  WARN 63840 --- [BioTrack SaaS Backend] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : constraint "uk_115r6tffs42hr19e1llnm6prv" of relation "biometric_data" does not exist, skipping
+Hibernate: 
+    alter table if exists biometric_data 
+       add constraint UK_115r6tffs42hr19e1llnm6prv unique (user_id)
+Hibernate: 
+    alter table if exists organizations 
+       drop constraint if exists UK_awuyon8bb2nyhrm3myixfswpm
+2026-03-25T20:11:29.221+05:30  WARN 63840 --- [BioTrack SaaS Backend] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-03-25T20:11:29.221+05:30  WARN 63840 --- [BioTrack SaaS Backend] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : constraint "uk_awuyon8bb2nyhrm3myixfswpm" of relation "organizations" does not exist, skipping
+Hibernate: 
+    alter table if exists organizations 
+       add constraint UK_awuyon8bb2nyhrm3myixfswpm unique (domain)
+Hibernate: 
+    alter table if exists organizations 
+       drop constraint if exists UK_p9pbw3flq9hkay8hdx3ypsldy
+2026-03-25T20:11:29.223+05:30  WARN 63840 --- [BioTrack SaaS Backend] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-03-25T20:11:29.223+05:30  WARN 63840 --- [BioTrack SaaS Backend] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : constraint "uk_p9pbw3flq9hkay8hdx3ypsldy" of relation "organizations" does not exist, skipping
+Hibernate: 
+    alter table if exists organizations 
+       add constraint UK_p9pbw3flq9hkay8hdx3ypsldy unique (name)
+Hibernate: 
+    alter table if exists users 
+       drop constraint if exists UK_6dotkott2kjsp8vw4d0m25fb7
+2026-03-25T20:11:29.224+05:30  WARN 63840 --- [BioTrack SaaS Backend] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-03-25T20:11:29.224+05:30  WARN 63840 --- [BioTrack SaaS Backend] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : constraint "uk_6dotkott2kjsp8vw4d0m25fb7" of relation "users" does not exist, skipping
+Hibernate: 
+    alter table if exists users 
+       add constraint UK_6dotkott2kjsp8vw4d0m25fb7 unique (email)
+Hibernate: 
+    alter table if exists users 
+       drop constraint if exists UK_r43af9ap4edm43mmtq01oddj6
+2026-03-25T20:11:29.226+05:30  WARN 63840 --- [BioTrack SaaS Backend] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-03-25T20:11:29.226+05:30  WARN 63840 --- [BioTrack SaaS Backend] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : constraint "uk_r43af9ap4edm43mmtq01oddj6" of relation "users" does not exist, skipping
+Hibernate: 
+    alter table if exists users 
+       add constraint UK_r43af9ap4edm43mmtq01oddj6 unique (username)
+Hibernate: 
+    alter table if exists attendance_records 
+       add constraint FKr9irc6kd0vax31m17o5b7bviu 
+       foreign key (organization_id) 
+       references organizations
+Hibernate: 
+    alter table if exists attendance_records 
+       add constraint FK2yka8cp9l26e4kkyab5iyf3ef 
+       foreign key (user_id) 
+       references users
+Hibernate: 
+    alter table if exists biometric_data 
+       add constraint FK69j1mt4f0o575rf2ux7gj5n6f 
+       foreign key (user_id) 
+       references users
+Hibernate: 
+    alter table if exists suspicious_attempts 
+       add constraint FKigu26o53425e7eksxs5s7hig7 
+       foreign key (user_id) 
+       references users
+Hibernate: 
+    alter table if exists suspicious_attempts 
+       add constraint FKmpabhk9pgllj2ako5avmyveci 
+       foreign key (organization_id) 
+       references organizations
+Hibernate: 
+    alter table if exists users 
+       add constraint FKqpugllwvyv37klq7ft9m8aqxk 
+       foreign key (organization_id) 
+       references organizations
+2026-03-25T20:11:29.237+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-25T20:11:29.402+05:30 DEBUG 63840 --- [BioTrack SaaS Backend] [           main] c.b.config.security.AuthTokenFilter      : Filter 'authenticationJwtTokenFilter' configured for use
+2026-03-25T20:11:29.460+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-25T20:11:29.851+05:30  WARN 63840 --- [BioTrack SaaS Backend] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-25T20:11:29.998+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@2f0dae44, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@79ac50fe, org.springframework.security.web.context.SecurityContextHolderFilter@4e22fdc0, org.springframework.security.web.header.HeaderWriterFilter@64e6f678, org.springframework.web.filter.CorsFilter@684c2c57, org.springframework.security.web.authentication.logout.LogoutFilter@3a571d3e, com.biotrack.config.security.AuthTokenFilter@4d529bc0, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@43b9ef41, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@71c45428, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@522fc67, org.springframework.security.web.session.SessionManagementFilter@2670435, org.springframework.security.web.access.ExceptionTranslationFilter@12e4822b, org.springframework.security.web.access.intercept.AuthorizationFilter@5b51a4c7]
+2026-03-25T20:11:30.189+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-03-25T20:11:30.194+05:30  INFO 63840 --- [BioTrack SaaS Backend] [           main] com.biotrack.BioTrackApplication         : Started BioTrackApplication in 2.386 seconds (process running for 2.508)
+2026-03-25T20:13:00.346+05:30  INFO 63840 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-25T20:13:00.346+05:30  INFO 63840 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-25T20:13:00.348+05:30  INFO 63840 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-03-25T20:13:00.351+05:30 DEBUG 63840 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /
+2026-03-25T20:13:00.353+05:30  WARN 63840 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/' (previous null). Performing CorsConfiguration lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-03-25T20:13:00.357+05:30 DEBUG 63840 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T20:13:00.357+05:30 DEBUG 63840 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.s.w.session.SessionManagementFilter  : Request requested invalid session id A9D172760299F7DA5F4188EB78451F8E
+2026-03-25T20:13:00.358+05:30  WARN 63840 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-03-25T20:13:00.360+05:30 ERROR 63840 --- [BioTrack SaaS Backend] [nio-8080-exec-2] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Full authentication is required to access this resource
+2026-03-25T20:13:00.361+05:30 DEBUG 63840 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-03-25T20:13:00.364+05:30 DEBUG 63840 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T20:13:00.364+05:30 ERROR 63840 --- [BioTrack SaaS Backend] [nio-8080-exec-2] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Full authentication is required to access this resource
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  05:50 min
+[INFO] Finished at: 2026-03-25T20:17:17+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.0:run (default-cli) on project backend-java: Process terminated with exit code: 137 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

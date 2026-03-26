@@ -1,0 +1,1595 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< com.biotrack:backend-java >----------------------
+[INFO] Building BioTrack SaaS Backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.0:run (default-cli) > test-compile @ backend-java >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ backend-java ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ backend-java ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 39 source files with javac [forked debug release 17] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ backend-java ---
+[INFO] skip non existing resourceDirectory /Users/pritamsharma/Documents/AI Biometric Attendance Authentication System/backend-java/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ backend-java ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] 
+[INFO] <<< spring-boot:3.2.0:run (default-cli) < test-compile @ backend-java <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.0:run (default-cli) @ backend-java ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2026-03-25T20:25:18.306+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] com.biotrack.BioTrackApplication         : Starting BioTrackApplication using Java 17.0.15 with PID 68200 (/Users/pritamsharma/Documents/AI Biometric Attendance Authentication System/backend-java/target/classes started by pritamsharma in /Users/pritamsharma/Documents/AI Biometric Attendance Authentication System/backend-java)
+2026-03-25T20:25:18.306+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [           main] com.biotrack.BioTrackApplication         : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-03-25T20:25:18.307+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] com.biotrack.BioTrackApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-03-25T20:25:18.621+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-25T20:25:18.621+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-25T20:25:18.689+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 64 ms. Found 5 JPA repository interfaces.
+2026-03-25T20:25:18.696+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-25T20:25:18.696+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-25T20:25:18.702+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.biotrack.core.repositories.AttendanceRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-03-25T20:25:18.702+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.biotrack.core.repositories.BiometricRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-03-25T20:25:18.703+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.biotrack.core.repositories.OrganizationRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-03-25T20:25:18.703+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.biotrack.core.repositories.SuspiciousRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-03-25T20:25:18.703+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.biotrack.core.repositories.UserRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-03-25T20:25:18.703+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 3 ms. Found 0 Redis repository interfaces.
+2026-03-25T20:25:18.933+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-03-25T20:25:18.937+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-25T20:25:18.937+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-03-25T20:25:18.959+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-25T20:25:18.960+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 636 ms
+2026-03-25T20:25:19.015+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-25T20:25:19.039+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-03-25T20:25:19.051+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-03-25T20:25:19.139+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-25T20:25:19.148+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-25T20:25:19.195+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@534762ed
+2026-03-25T20:25:19.196+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-25T20:25:19.214+05:30  WARN 68200 --- [BioTrack SaaS Backend] [           main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-25T20:25:19.544+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-25T20:25:19.628+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-25T20:25:19.792+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [           main] c.b.config.security.AuthTokenFilter      : Filter 'authenticationJwtTokenFilter' configured for use
+2026-03-25T20:25:19.873+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-25T20:25:20.213+05:30  WARN 68200 --- [BioTrack SaaS Backend] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-25T20:25:20.373+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@32df1a2a, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4fecdf0b, org.springframework.security.web.context.SecurityContextHolderFilter@7c7478ac, org.springframework.security.web.header.HeaderWriterFilter@5d59ad49, org.springframework.web.filter.CorsFilter@4c431e2a, org.springframework.security.web.authentication.logout.LogoutFilter@578a12e9, com.biotrack.config.security.AuthTokenFilter@7d6a9d5e, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@13473685, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@61a809ee, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@33317d26, org.springframework.security.web.session.SessionManagementFilter@a263df9, org.springframework.security.web.access.ExceptionTranslationFilter@1eaf95d2, org.springframework.security.web.access.intercept.AuthorizationFilter@7061a5e7]
+2026-03-25T20:25:20.561+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-03-25T20:25:20.567+05:30  INFO 68200 --- [BioTrack SaaS Backend] [           main] com.biotrack.BioTrackApplication         : Started BioTrackApplication in 2.401 seconds (process running for 2.521)
+Hibernate: 
+    select
+        count(*) 
+    from
+        organizations o1_0
+2026-03-25T20:26:09.545+05:30  INFO 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-25T20:26:09.545+05:30  INFO 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-25T20:26:09.546+05:30  INFO 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-03-25T20:26:09.549+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:26:09.552+05:30  WARN 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/api/attendance/latest' (previous null). Performing CorsConfiguration lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-03-25T20:26:19.508+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:26:29.503+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:26:39.506+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:26:48.019+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:26:58.023+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:27:08.021+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:27:18.021+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:27:28.024+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:27:38.236+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:27:44.052+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:27:44.052+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:27:47.447+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:27:47.447+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:27:48.237+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:27:58.236+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:28:08.236+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:28:18.236+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:28:28.237+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:29:01.235+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:29:20.280+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:29:23.726+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-03-25T20:29:23.728+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T20:29:23.728+05:30  WARN 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/api/auth/login' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-03-25T20:29:23.729+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-03-25T20:29:23.988+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+Hibernate: 
+    select
+        o1_0.id,
+        o1_0.active,
+        o1_0.address,
+        o1_0.contact_email,
+        o1_0.created_at,
+        o1_0.deleted,
+        o1_0.domain,
+        o1_0.late_grace_in_minutes,
+        o1_0.name,
+        o1_0.updated_at 
+    from
+        organizations o1_0 
+    where
+        o1_0.id=?
+2026-03-25T20:29:24.026+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing GET /api/attendance/latest
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-03-25T20:29:24.037+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Secured GET /api/attendance/latest
+Hibernate: 
+    select
+        ar1_0.id,
+        ar1_0.check_in_time,
+        ar1_0.check_out_time,
+        ar1_0.confidence_score,
+        ar1_0.created_at,
+        ar1_0.deleted,
+        ar1_0.device_identifier,
+        ar1_0.location,
+        ar1_0.organization_id,
+        ar1_0.reason,
+        ar1_0.status,
+        ar1_0.updated_at,
+        ar1_0.user_id 
+    from
+        attendance_records ar1_0 
+    where
+        ar1_0.organization_id=? 
+    order by
+        ar1_0.check_in_time desc 
+    fetch
+        first ? rows only
+2026-03-25T20:29:28.022+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:29:32.189+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-03-25T20:29:32.189+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T20:29:32.190+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-03-25T20:29:32.278+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+Hibernate: 
+    select
+        o1_0.id,
+        o1_0.active,
+        o1_0.address,
+        o1_0.contact_email,
+        o1_0.created_at,
+        o1_0.deleted,
+        o1_0.domain,
+        o1_0.late_grace_in_minutes,
+        o1_0.name,
+        o1_0.updated_at 
+    from
+        organizations o1_0 
+    where
+        o1_0.id=?
+2026-03-25T20:29:32.585+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /api/attendance/mark
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-03-25T20:29:32.589+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Secured POST /api/attendance/mark
+Hibernate: 
+    select
+        bd1_0.id,
+        bd1_0.body_profile,
+        bd1_0.created_at,
+        bd1_0.deleted,
+        bd1_0.enrollment_version,
+        bd1_0.face_embedding,
+        bd1_0.updated_at,
+        bd1_0.user_id,
+        bd1_0.verified,
+        bd1_0.voice_embedding 
+    from
+        biometric_data bd1_0 
+    where
+        bd1_0.user_id=?
+2026-03-25T20:29:38.022+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:29:48.236+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:29:58.235+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:30:08.235+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:30:18.236+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:30:28.236+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:30:38.236+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:30:48.908+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:30:58.020+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:31:06.238+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/auth/login
+2026-03-25T20:31:06.242+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-03-25T20:31:06.244+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T20:31:06.245+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-03-25T20:31:06.364+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+Hibernate: 
+    select
+        o1_0.id,
+        o1_0.active,
+        o1_0.address,
+        o1_0.contact_email,
+        o1_0.created_at,
+        o1_0.deleted,
+        o1_0.domain,
+        o1_0.late_grace_in_minutes,
+        o1_0.name,
+        o1_0.updated_at 
+    from
+        organizations o1_0 
+    where
+        o1_0.id=?
+2026-03-25T20:31:06.419+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:31:06.419+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:31:08.236+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:31:16.425+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:31:18.235+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:31:26.424+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:31:28.236+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:31:36.424+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:31:38.236+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:31:46.423+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:31:48.023+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:31:57.238+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:31:58.022+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:32:07.238+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:32:08.025+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:32:17.235+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:32:18.020+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:32:18.536+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:32:18.573+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:32:28.579+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:32:29.106+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:32:29.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:32:34.865+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:32:34.865+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:32:39.235+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:32:49.235+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:32:59.235+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:33:09.236+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:33:19.235+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:33:27.217+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:33:27.217+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:33:29.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:33:37.221+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:33:37.724+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:33:37.724+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:33:41.883+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:33:41.883+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:33:48.420+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:33:49.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:33:52.205+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:33:56.299+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:33:56.299+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:33:59.236+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:34:09.235+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:34:19.236+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:34:29.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:34:39.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:34:49.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:34:59.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:35:09.236+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:35:19.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:35:29.235+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:35:39.235+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:35:49.236+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:36:01.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:36:09.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:36:19.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:36:29.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:36:39.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:36:49.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:36:59.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:37:09.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:37:19.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:37:29.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:37:39.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:37:49.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:37:59.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:38:09.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:38:19.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:38:29.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:38:39.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:38:49.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:38:59.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:39:09.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:39:19.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:39:29.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:39:39.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:39:49.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:39:59.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:40:09.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:40:19.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:40:29.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:40:39.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:40:49.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:40:59.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:41:09.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:41:19.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:41:29.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:41:39.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:41:49.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:41:59.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:42:09.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:42:19.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:42:29.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:42:39.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:42:49.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:42:59.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:43:09.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:43:19.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:43:29.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:43:39.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:43:49.111+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:43:59.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:44:09.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:44:19.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:44:29.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:44:39.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:44:49.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:44:59.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:45:09.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:45:19.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:45:29.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:45:39.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:45:49.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:45:59.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:46:09.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:46:19.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:46:29.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:46:39.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:46:49.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:46:59.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:47:09.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:47:19.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:47:29.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:47:39.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:47:49.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:47:59.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:48:09.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:48:19.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:48:29.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:48:39.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:48:49.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:48:59.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:49:09.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:49:19.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:49:29.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:49:39.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:49:49.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:49:59.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:50:09.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:50:19.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:50:29.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:50:39.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:50:49.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:50:59.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:51:09.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:51:19.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:51:29.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:51:39.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:51:49.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:51:59.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:52:09.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:52:19.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:52:29.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:52:39.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:52:49.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:52:59.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:53:09.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:53:19.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:53:29.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:53:39.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:53:49.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:53:59.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:54:09.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:54:19.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:54:29.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:54:39.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:54:49.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:54:59.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:55:09.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:55:19.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:55:29.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:55:39.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:55:49.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:55:59.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:56:09.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:56:19.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:56:29.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:56:39.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:56:49.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:56:59.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:57:09.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:57:19.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:57:29.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:57:39.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:57:49.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:57:59.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:58:09.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:58:19.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:58:29.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:58:39.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:58:49.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:58:59.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:59:09.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:59:19.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:59:29.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:59:39.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:59:49.107+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T20:59:59.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:00:09.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:00:19.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:00:29.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:00:39.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:00:49.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:00:59.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:01:09.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:01:19.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:01:29.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:01:39.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:01:49.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:01:59.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:02:09.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:02:19.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:02:29.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:02:39.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:02:49.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:02:59.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:03:09.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:03:19.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:03:29.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:03:39.106+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:03:49.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:03:59.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:04:09.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:04:19.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:04:29.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:04:39.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:04:49.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:04:59.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:05:09.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:05:19.108+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:05:29.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:05:39.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:05:49.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:05:59.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:06:09.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:06:19.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:06:29.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:06:39.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:06:49.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:06:59.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:07:09.111+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:07:19.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:07:29.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:07:39.110+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:07:49.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:07:59.109+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:08:09.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:08:19.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:08:29.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:08:39.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:08:49.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:08:59.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:10:01.236+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:11:01.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:12:01.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:13:01.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:14:01.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:15:01.236+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:16:01.235+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:17:01.232+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:18:01.231+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:19:01.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:20:01.232+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:21:01.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:22:01.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:23:01.232+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:24:01.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:25:01.232+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:26:01.231+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:27:01.232+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:28:01.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:29:01.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:30:01.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:31:01.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:32:01.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:33:01.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:34:01.235+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:35:01.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:36:01.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:37:01.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:38:01.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:39:01.232+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:40:01.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:41:01.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:42:01.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:43:01.232+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:44:01.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:45:01.236+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:46:01.230+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:47:01.232+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:48:01.232+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:49:01.231+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:50:01.238+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:51:01.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:52:01.229+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:53:01.232+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:54:01.231+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:55:01.231+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:56:01.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:57:01.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:58:01.232+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T21:59:01.231+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:00:01.234+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:01:01.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:02:01.232+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:03:01.232+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:04:01.232+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:05:01.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:06:01.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:07:01.232+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:08:01.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:09:01.232+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:10:01.233+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:11:01.231+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:12:01.230+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:13:01.228+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:14:01.226+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:15:01.226+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:16:01.227+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:17:01.227+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:18:01.228+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:19:01.228+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:20:01.228+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:21:01.227+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:22:01.227+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:23:01.226+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:24:01.228+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:25:01.225+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:26:01.227+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:27:01.228+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:28:01.225+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:29:01.227+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:30:01.226+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:31:01.228+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:32:01.227+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:33:01.225+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:34:01.226+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:35:01.227+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:36:01.226+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:37:01.226+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:38:01.225+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:39:01.227+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:40:01.225+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:41:01.226+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:42:01.224+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:43:01.226+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:44:01.225+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:45:01.229+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:46:01.226+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:47:01.228+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:48:01.226+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:49:01.226+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:49:26.408+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:49:29.098+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:49:32.868+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:49:42.871+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:49:52.872+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:50:02.870+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:50:09.147+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:50:10.063+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:50:12.869+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:50:20.613+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/suspicious/active
+2026-03-25T22:50:20.613+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/suspicious/active
+2026-03-25T22:50:21.361+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:50:21.362+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:50:41.396+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:50:41.396+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T22:51:33.642+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/auth/login
+2026-03-25T22:51:33.645+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-03-25T22:51:33.647+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:51:33.647+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-03-25T22:51:33.797+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.s.a.dao.DaoAuthenticationProvider    : Failed to find user 'superadmin@gmail.com'
+2026-03-25T22:51:33.801+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Bad credentials
+2026-03-25T22:51:33.804+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-03-25T22:51:33.806+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:51:33.806+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Full authentication is required to access this resource
+2026-03-25T22:51:41.348+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-03-25T22:51:41.349+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:51:41.349+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-03-25T22:51:41.475+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.s.a.dao.DaoAuthenticationProvider    : Failed to find user 'admin@example.com'
+2026-03-25T22:51:41.475+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Bad credentials
+2026-03-25T22:51:41.475+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-03-25T22:51:41.476+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:51:41.476+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Full authentication is required to access this resource
+2026-03-25T22:51:50.830+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-03-25T22:51:50.832+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:51:50.832+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-03-25T22:51:50.957+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.s.a.dao.DaoAuthenticationProvider    : Failed to find user 'admin@example.com'
+2026-03-25T22:51:50.958+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Bad credentials
+2026-03-25T22:51:50.958+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-03-25T22:51:50.958+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:51:50.958+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Full authentication is required to access this resource
+2026-03-25T22:51:51.830+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-03-25T22:51:51.831+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:51:51.832+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-03-25T22:51:51.957+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.s.a.dao.DaoAuthenticationProvider    : Failed to find user 'admin@example.com'
+2026-03-25T22:51:51.957+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Bad credentials
+2026-03-25T22:51:51.957+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-03-25T22:51:51.957+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:51:51.957+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Full authentication is required to access this resource
+2026-03-25T22:51:52.380+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-03-25T22:51:52.381+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:51:52.382+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-03-25T22:51:52.497+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.s.a.dao.DaoAuthenticationProvider    : Failed to find user 'admin@example.com'
+2026-03-25T22:51:52.497+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Bad credentials
+2026-03-25T22:51:52.497+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-03-25T22:51:52.497+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:51:52.498+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Full authentication is required to access this resource
+2026-03-25T22:51:52.662+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-03-25T22:51:52.663+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:51:52.663+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-03-25T22:51:52.778+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.s.a.dao.DaoAuthenticationProvider    : Failed to find user 'admin@example.com'
+2026-03-25T22:51:52.779+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Bad credentials
+2026-03-25T22:51:52.779+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-03-25T22:51:52.779+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:51:52.779+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Full authentication is required to access this resource
+2026-03-25T22:51:53.480+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-03-25T22:51:53.481+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:51:53.481+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-03-25T22:51:53.606+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.s.a.dao.DaoAuthenticationProvider    : Failed to find user 'admin@example.com'
+2026-03-25T22:51:53.606+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Bad credentials
+2026-03-25T22:51:53.607+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-03-25T22:51:53.607+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:51:53.607+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Full authentication is required to access this resource
+2026-03-25T22:52:18.860+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/mark
+2026-03-25T22:52:22.255+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/mark
+2026-03-25T22:52:29.522+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/mark
+2026-03-25T22:52:34.689+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/mark
+2026-03-25T22:52:39.673+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/mark
+2026-03-25T22:52:44.473+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/mark
+2026-03-25T22:52:50.606+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/mark
+2026-03-25T22:53:00.622+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/mark
+2026-03-25T22:53:13.511+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-03-25T22:53:13.513+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:53:13.513+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-03-25T22:53:13.645+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.s.a.dao.DaoAuthenticationProvider    : Failed to find user 'admin@example.com'
+2026-03-25T22:53:13.645+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Bad credentials
+2026-03-25T22:53:13.646+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-03-25T22:53:13.646+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:53:13.646+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Full authentication is required to access this resource
+2026-03-25T22:53:27.893+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-03-25T22:53:27.894+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:53:27.894+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-03-25T22:53:28.022+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.s.a.dao.DaoAuthenticationProvider    : Failed to find user 'admin@example.com'
+2026-03-25T22:53:28.022+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Bad credentials
+2026-03-25T22:53:28.022+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-03-25T22:53:28.022+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:53:28.023+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Full authentication is required to access this resource
+2026-03-25T22:54:08.714+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-03-25T22:54:08.715+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:54:08.715+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-03-25T22:54:08.856+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.s.a.dao.DaoAuthenticationProvider    : Failed to find user 'admin@example.com'
+2026-03-25T22:54:08.857+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Bad credentials
+2026-03-25T22:54:08.857+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-03-25T22:54:08.857+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:54:08.857+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Full authentication is required to access this resource
+2026-03-25T22:54:42.821+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/mark
+2026-03-25T22:55:24.896+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-03-25T22:55:24.898+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:55:24.898+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-03-25T22:55:25.030+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.s.a.dao.DaoAuthenticationProvider    : Failed to authenticate since password does not match stored value
+2026-03-25T22:55:25.030+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Bad credentials
+2026-03-25T22:55:25.030+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-03-25T22:55:25.031+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T22:55:25.031+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Full authentication is required to access this resource
+2026-03-25T22:59:39.019+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/biometric/voice/enroll
+2026-03-25T23:00:04.760+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:00:04.761+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:00:05.506+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:00:05.506+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:00:31.225+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/biometric/voice/enroll
+2026-03-25T23:01:43.981+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:02:15.421+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:02:24.075+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:02:24.075+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:06:50.123+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/mark
+2026-03-25T23:24:17.151+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/mark
+2026-03-25T23:24:32.464+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/mark
+2026-03-25T23:24:55.403+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-03-25T23:24:55.406+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T23:24:55.406+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-03-25T23:24:55.534+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.s.a.dao.DaoAuthenticationProvider    : Failed to find user 'admin@example.com'
+2026-03-25T23:24:55.535+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Bad credentials
+2026-03-25T23:24:55.535+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-03-25T23:24:55.536+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T23:24:55.536+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Full authentication is required to access this resource
+2026-03-25T23:25:05.939+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-03-25T23:25:05.940+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T23:25:05.940+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-03-25T23:25:06.066+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.s.a.dao.DaoAuthenticationProvider    : Failed to find user 'admin@example.com'
+2026-03-25T23:25:06.066+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Bad credentials
+2026-03-25T23:25:06.066+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-03-25T23:25:06.067+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T23:25:06.067+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Full authentication is required to access this resource
+2026-03-25T23:26:26.840+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/auth/login
+2026-03-25T23:26:26.844+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-03-25T23:26:26.844+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T23:26:26.845+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-03-25T23:26:26.968+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+Hibernate: 
+    select
+        o1_0.id,
+        o1_0.active,
+        o1_0.address,
+        o1_0.contact_email,
+        o1_0.created_at,
+        o1_0.deleted,
+        o1_0.domain,
+        o1_0.late_grace_in_minutes,
+        o1_0.name,
+        o1_0.updated_at 
+    from
+        organizations o1_0 
+    where
+        o1_0.id=?
+2026-03-25T23:26:27.051+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:26:27.052+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:27:06.702+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-03-25T23:27:06.703+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T23:27:06.703+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-03-25T23:27:06.826+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+Hibernate: 
+    select
+        o1_0.id,
+        o1_0.active,
+        o1_0.address,
+        o1_0.contact_email,
+        o1_0.created_at,
+        o1_0.deleted,
+        o1_0.domain,
+        o1_0.late_grace_in_minutes,
+        o1_0.name,
+        o1_0.updated_at 
+    from
+        organizations o1_0 
+    where
+        o1_0.id=?
+2026-03-25T23:27:06.882+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:27:06.882+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:27:16.887+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:27:24.713+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:27:53.347+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:27:53.347+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:27:57.694+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:28:07.699+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:28:44.312+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:28:44.313+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:29:35.457+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:29:45.463+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:29:55.466+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:30:05.462+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:30:15.463+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:30:25.463+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:30:35.464+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:30:45.466+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:30:55.462+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:31:05.463+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:31:15.463+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:31:25.463+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:31:32.086+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:31:35.465+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:31:45.466+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:31:55.466+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:32:05.464+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:32:15.459+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:33:42.163+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:34:08.878+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:34:11.032+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:34:14.005+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:34:20.854+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:34:27.801+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:34:30.617+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:34:32.381+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:34:36.908+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:34:49.517+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:34:50.217+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:34:53.441+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:34:53.442+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:35:48.238+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:35:48.238+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:35:49.231+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:35:49.231+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:35:51.256+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:35:51.256+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:35:56.223+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:35:56.223+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:36:14.254+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /h2-console/query.do?jsessionid=c94f2aa244a17a1f8420280c00d01c09
+2026-03-25T23:36:14.265+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T23:36:14.266+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.s.w.session.SessionManagementFilter  : Request requested invalid session id A9D172760299F7DA5F4188EB78451F8E
+2026-03-25T23:36:14.268+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Full authentication is required to access this resource
+2026-03-25T23:36:14.268+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /error?jsessionid=c94f2aa244a17a1f8420280c00d01c09
+2026-03-25T23:36:14.269+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T23:36:14.269+05:30 ERROR 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] c.b.config.security.AuthEntryPointJwt    : Unauthorized error: Full authentication is required to access this resource
+2026-03-25T23:37:12.283+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:37:59.700+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:38:02.533+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:38:06.541+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:38:08.217+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:38:08.218+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:38:08.959+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:38:08.959+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:39:37.195+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:39:45.679+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:39:58.534+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-03-25T23:39:58.537+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-25T23:39:58.537+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.body_profile_enrolled,
+        u1_0.created_at,
+        u1_0.deleted,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.face_enrolled,
+        u1_0.full_name,
+        u1_0.organization_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.voice_enrolled 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-03-25T23:39:58.666+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+Hibernate: 
+    select
+        o1_0.id,
+        o1_0.active,
+        o1_0.address,
+        o1_0.contact_email,
+        o1_0.created_at,
+        o1_0.deleted,
+        o1_0.domain,
+        o1_0.late_grace_in_minutes,
+        o1_0.name,
+        o1_0.updated_at 
+    from
+        organizations o1_0 
+    where
+        o1_0.id=?
+2026-03-25T23:39:58.720+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:39:58.724+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:40:08.725+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:40:14.672+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:40:14.673+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:40:17.998+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:40:17.998+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:40:20.812+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:40:20.813+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:40:44.292+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:40:44.292+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:40:47.020+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:40:47.020+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/attendance/latest
+2026-03-25T23:40:49.585+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+2026-03-25T23:40:49.585+05:30 DEBUG 68200 --- [BioTrack SaaS Backend] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/users
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  03:24 h
+[INFO] Finished at: 2026-03-25T23:49:38+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.0:run (default-cli) on project backend-java: Process terminated with exit code: 137 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
